@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "description": "Reproducible sample & adversarial bond evaluation dataset (strictly labelled SAMPLE / SYNTHETIC)",
+    "data_classification": "SAMPLE"
+  },
+  "pricing_cases": [
+    {
+      "name": "10Y Sovereign Semi-Annual ACT/ACT ICMA",
+      "bond": {
+        "isin_or_code": "EVAL-GSEC-ICMA",
+        "issuer": "Sample Sovereign Treasury",
+        "face_value": "1000.00",
+        "coupon_rate": "0.0718",
+        "issue_date": "2024-04-15",
+        "maturity_date": "2034-04-15",
+        "coupon_frequency": "SEMI_ANNUAL",
+        "day_count_convention": "ACT/ACT_ICMA",
+        "currency": "INR"
+      },
+      "settlement_date": "2026-12-04",
+      "market_yield": "0.0705",
+      "compounding_convention": "PERIODIC"
+    },
+    {
+      "name": "5Y Corporate Annual ACT/365",
+      "bond": {
+        "isin_or_code": "EVAL-CORP-365",
+        "issuer": "Sample Infrastructure AAA",
+        "face_value": "100000.00",
+        "coupon_rate": "0.0825",
+        "issue_date": "2024-06-30",
+        "maturity_date": "2029-06-30",
+        "coupon_frequency": "ANNUAL",
+        "day_count_convention": "ACT/365",
+        "currency": "INR"
+      },
+      "settlement_date": "2026-12-04",
+      "market_yield": "0.0810",
+      "compounding_convention": "PERIODIC"
+    },
+    {
+      "name": "3Y Zero-Coupon Strip ACT/ACT ISDA (Semi-Annual Compounding)",
+      "bond": {
+        "isin_or_code": "EVAL-ZERO-ISDA",
+        "issuer": "Sample Zero Strip",
+        "face_value": "1000.00",
+        "coupon_rate": "0",
+        "issue_date": "2025-01-15",
+        "maturity_date": "2028-01-15",
+        "coupon_frequency": "ZERO",
+        "day_count_convention": "ACT/ACT_ISDA",
+        "currency": "USD"
+      },
+      "settlement_date": "2026-12-04",
+      "market_yield": "0.0440",
+      "compounding_convention": "SEMI_ANNUAL"
+    },
+    {
+      "name": "Leap-Year EOM Quarterly US 30/360",
+      "bond": {
+        "isin_or_code": "EVAL-LEAP-US30",
+        "issuer": "Sample Leap Corp",
+        "face_value": "1000.00",
+        "coupon_rate": "0.0600",
+        "issue_date": "2024-02-29",
+        "maturity_date": "2028-02-29",
+        "coupon_frequency": "QUARTERLY",
+        "day_count_convention": "US_30/360",
+        "currency": "USD"
+      },
+      "settlement_date": "2026-08-31",
+      "market_yield": "0.0550",
+      "compounding_convention": "PERIODIC"
+    },
+    {
+      "name": "Short Front Stub Monthly 30E/360",
+      "bond": {
+        "isin_or_code": "EVAL-STUB-30E",
+        "issuer": "Sample Monthly Issuer",
+        "face_value": "1000.00",
+        "coupon_rate": "0.0720",
+        "issue_date": "2026-01-05",
+        "maturity_date": "2028-06-30",
+        "coupon_frequency": "MONTHLY",
+        "day_count_convention": "30E/360",
+        "currency": "EUR"
+      },
+      "settlement_date": "2026-12-04",
+      "market_yield": "-0.0050",
+      "compounding_convention": "PERIODIC"
+    },
+    {
+      "name": "Long Front Stub Semi-Annual ACT/360",
+      "bond": {
+        "isin_or_code": "EVAL-LONG-STUB",
+        "issuer": "Sample Long Stub Issuer",
+        "face_value": "5000.00",
+        "coupon_rate": "0.0650",
+        "issue_date": "2025-01-01",
+        "first_coupon_date": "2025-10-15",
+        "maturity_date": "2030-10-15",
+        "coupon_frequency": "SEMI_ANNUAL",
+        "day_count_convention": "ACT/360",
+        "currency": "USD"
+      },
+      "settlement_date": "2026-12-04",
+      "market_yield": "0.0620",
+      "compounding_convention": "PERIODIC"
+    }
+  ],
+  "elasticity_cases": [
+    {
+      "name": "Synthetic Isoelastic Auction Demand",
+      "model_type": "ISOELASTIC",
+      "baseline_price": "1012.50",
+      "baseline_quantity": "10000",
+      "elasticity_coefficient": "-1.25",
+      "data_classification": "SYNTHETIC"
+    },
+    {
+      "name": "Synthetic Linear Auction Demand",
+      "model_type": "LINEAR",
+      "baseline_price": "985.00",
+      "baseline_quantity": "5000",
+      "elasticity_coefficient": "-0.85",
+      "data_classification": "SYNTHETIC"
+    }
+  ]
+}

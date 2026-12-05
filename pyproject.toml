@@ -1,0 +1,18 @@
+[project]
+name = "yubi-bond-pricing-engine"
+version = "0.1.0"
+description = "Deterministic, high-precision bond pricing engine and analytics platform"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
